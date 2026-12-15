@@ -1,3 +1,11 @@
+# Matroid Theory in Lean 4 — AI-Friendly Edition (`ToolsEnabled/matroid-lean4`)
+
+> **Explicitly AI-Friendly & Open-Source (Apache-2.0):** Both human mathematicians and verified AI theorem-proving agents are explicitly welcomed here! See [`CONTRIBUTING.md`](CONTRIBUTING.md), [`AGENTS.md`](AGENTS.md), and [`ROADMAP.md`](ROADMAP.md) for active proof targets and verification gates.
+>
+> This is an independent Apache-2.0 edition maintained under `ToolsEnabled/matroid-lean4` (see [`NOTICE`](NOTICE) for upstream attribution). Direct all issues and pull requests here rather than to upstream forks.
+
+---
+
 This repo is aiming to formalize the bread and butter of matroid theory in lean4.
 The goal is eventually to have is all included in the lean4 math library :
 https://github.com/leanprover-community/mathlib4

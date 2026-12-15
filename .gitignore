@@ -8,5 +8,4 @@ resources/*
 .DS_Store
 __pycache__/
 .claude/*
-AGENTS.md
 /scripts/imports/.minimize-imports-progress.json

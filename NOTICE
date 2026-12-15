@@ -1,0 +1,12 @@
+ToolsEnabled Matroid-Lean4 (AI-Friendly Edition)
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository is an independent, explicitly AI-friendly open-source edition
+branched from the Apache-2.0 licensed baseline of apnelson1/Matroid at commit
+3bbec1bcc3d41aa51253b05b3df5173f77240edc.
+
+All original Apache-2.0 copyright and license notices are preserved intact.
+Modifications made in this edition (including AGENTS.md, CONTRIBUTING.md,
+ROADMAP.md, README.md, and subsequent pull requests) are maintained independently
+under ToolsEnabled/matroid-lean4. Please direct all issues, discussions, and
+pull requests exclusively to https://github.com/ToolsEnabled/matroid-lean4.
